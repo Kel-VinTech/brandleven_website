@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import {
-  Globe, Target, Megaphone, ArrowRight, Layers, Zap, BarChart3
+  Globe, Target, Megaphone, ArrowRight, Layers, Zap, BarChart3, Video, Languages, PhoneCall
 } from "lucide-react";
 import Layout from "@/components/Layout";
 import SectionHeading from "@/components/SectionHeading";
@@ -25,6 +25,21 @@ const systemServices = [
     title: "Content Strategy & Planning",
     desc: "A clear content roadmap that positions your brand, builds authority, and supports every stage of the customer journey.",
   },
+  {
+    icon: Video,
+    title: "AI Voice & Video Content",
+    desc: "Voiced ad creatives, UGC-style ads, explainers and short-form content produced as part of your growth system, not one-off posts.",
+  },
+  {
+    icon: Languages,
+    title: "Multilingual Dubbing",
+    desc: "One campaign, many markets. We dub and localise content so your message sounds natural wherever your customers are.",
+  },
+  {
+    icon: PhoneCall,
+    title: "AI Voice Agent for Lead Capture",
+    desc: "An AI voice agent that answers enquiries, qualifies leads and books strategy calls directly into your calendar.",
+  },
 ];
 
 const systemBenefits = [
@@ -36,7 +51,7 @@ const systemBenefits = [
 const Services = () => {
   useSEO({
     title: "Our System — Integrated Digital Marketing Services | Brandleven",
-    description: "Explore Brandleven's integrated marketing system: audience growth, content strategy, and conversion-focused web experiences engineered to drive measurable revenue.",
+    description: "Explore Brandleven's integrated marketing system: AI voice and video content, multilingual dubbing, an AI voice agent for lead capture, audience growth, content strategy, and conversion-focused web experiences engineered to drive measurable revenue.",
     canonicalPath: "/services",
   });
   return (

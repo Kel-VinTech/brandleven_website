@@ -87,7 +87,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Email</h3>
-                    <a href="mailto:contactbrandleven@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">contactbrandleven@gmail.com</a>
+                    <a href="mailto:contact@brandleven.tech" className="text-muted-foreground hover:text-primary transition-colors">contact@brandleven.tech</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">

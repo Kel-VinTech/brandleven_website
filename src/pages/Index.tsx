@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import {
   ArrowRight, CheckCircle, Star, Users, TrendingUp,
   Globe, Megaphone, Target, Handshake, Eye, RefreshCw,
-  BarChart3, Zap, Shield, Layers
+  BarChart3, Zap, Shield, Layers, Mic, Languages, Video, PhoneCall
 } from "lucide-react";
 import Layout from "@/components/Layout";
 import SectionHeading from "@/components/SectionHeading";
@@ -79,7 +79,7 @@ const results = [
   { icon: Globe, text: "Improved lead generation through structured digital systems" },
   { icon: Megaphone, text: "Enhanced customer engagement and conversion across digital channels" },
   { icon: BarChart3, text: "Supported businesses in building scalable marketing foundations" },
-  { icon: Users, text: "Delivered integrated marketing systems for 150+ brands worldwide" },
+  { icon: Users, text: "Delivered integrated marketing systems for 20+ brands worldwide" },
 ];
 
 const whyUs = [
@@ -98,6 +98,14 @@ const whyUs = [
     title: "Strategy, Execution & Optimization",
     desc: "We combine strategy, execution, and continuous optimization to drive consistent, compounding growth.",
   },
+];
+
+
+const aiContentFeatures = [
+  { icon: Mic, text: "AI-voiced ad creatives & UGC ads" },
+  { icon: Languages, text: "Multilingual dubbing & localisation" },
+  { icon: Video, text: "Explainer and short-form video voiceover" },
+  { icon: PhoneCall, text: "AI voice agent for lead capture & call booking" },
 ];
 
 const testimonials = [
@@ -165,7 +173,7 @@ const Index = () => {
                 className="mt-8 flex items-center gap-6 text-sm text-muted-foreground"
               >
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle size={14} className="text-primary" /> 150+ brands served
+                  <CheckCircle size={14} className="text-primary" /> 20+ brands served
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Star size={14} className="fill-primary text-primary" /> Integrated marketing systems
@@ -263,8 +271,38 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Packages */}
+      {/* AI Voice & Video Content System */}
       <section className="section-alt py-20 md:py-28">
+        <div className="container mx-auto px-4">
+          <ScrollReveal>
+            <SectionHeading
+              badge="AI Voice & Video Content System"
+              title="Content That Sounds Human. Systems That Convert."
+              subtitle="Inside every Brandleven system is an AI voice and video content engine. We produce voiced ad creatives, UGC-style ads, explainers and short-form content, then localise them with multilingual dubbing so one campaign can speak to customers in different markets. On the conversion side, an AI voice agent can answer enquiries, qualify leads and book strategy calls, so interest turns into appointments without waiting on office hours."
+            />
+          </ScrollReveal>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+            {aiContentFeatures.map((f, i) => (
+              <ScrollReveal key={i} delay={i * 0.08}>
+                <div className="bg-card border border-border rounded-xl p-6 h-full hover:shadow-lg hover:border-primary/20 transition-all duration-300">
+                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+                    <f.icon size={22} className="text-primary" />
+                  </div>
+                  <p className="text-foreground font-medium leading-relaxed">{f.text}</p>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+          <div className="text-center">
+            <Button variant="cta" size="lg" asChild className="text-base px-8 py-6">
+              <a href="/contact">Request a Strategy Call <ArrowRight size={18} /></a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Packages */}
+      <section className="py-20 md:py-28">
         <div className="container mx-auto px-4">
           <ScrollReveal>
             <SectionHeading
@@ -307,7 +345,7 @@ const Index = () => {
       </section>
 
       {/* Results */}
-      <section className="py-20 md:py-28">
+      <section className="section-alt py-20 md:py-28">
         <div className="container mx-auto px-4">
           <ScrollReveal>
             <SectionHeading
@@ -332,7 +370,7 @@ const Index = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="section-alt py-20 md:py-28">
+      <section className="py-20 md:py-28">
         <div className="container mx-auto px-4">
           <ScrollReveal>
             <SectionHeading
@@ -358,7 +396,7 @@ const Index = () => {
       </section>
 
       {/* Testimonials */}
-      <section className="py-20 md:py-28">
+      <section className="section-alt py-20 md:py-28">
         <div className="container mx-auto px-4">
           <ScrollReveal>
             <SectionHeading badge="Testimonials" title="Trusted by Founders Building Real Growth" subtitle="Business leaders who chose integrated strategy, structured execution, and measurable outcomes." />
@@ -385,14 +423,14 @@ const Index = () => {
       </section>
 
       {/* FAQ */}
-      <section className="section-alt py-20 md:py-28">
+      <section className="py-20 md:py-28">
         <div className="container mx-auto px-4 max-w-3xl">
           <ScrollReveal>
             <SectionHeading badge="FAQ" title="Frequently Asked Questions" />
           </ScrollReveal>
           <div className="space-y-4">
             {[
-              { q: "What makes Brandleven different from other agencies?", a: "Most agencies deliver isolated services — a website here, social media there. We design and manage integrated marketing systems that combine strategy, execution, and optimization to drive measurable business outcomes." },
+              { q: "What makes Brandleven different?", a: "We design and manage integrated marketing systems — not isolated services — that combine strategy, execution, and optimization to drive measurable business outcomes." },
               { q: "How long does it take to see results?", a: "Most clients see meaningful improvements in reach, engagement, and lead generation within the first 30–60 days of system launch, with results compounding through ongoing optimization." },
               { q: "Do you work with businesses outside the UK?", a: "Yes. We operate fully remotely and partner with growth-focused businesses worldwide." },
               { q: "Which system tier is right for my business?", a: "It depends on your stage. The Basic System establishes your digital foundation, the Growth System attracts and engages your audience, and the Scale System is a fully managed engine for generating demand and driving revenue. We'll guide you to the right fit." },

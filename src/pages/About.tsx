@@ -14,8 +14,8 @@ const values = [
 
 const About = () => {
   useSEO({
-    title: "About Brandleven — Systems-Led Digital Marketing Agency",
-    description: "Brandleven is a digital marketing agency that designs and manages integrated systems to help businesses attract, convert, and grow revenue.",
+    title: "About Brandleven — A Systems-Led Growth Studio",
+    description: "Brandleven builds productized growth systems for ambitious businesses — integrated Attract, Convert and Grow systems powered by AI voice and video content, managed social presence, and conversion-focused web experiences.",
     canonicalPath: "/about",
   });
   return (
@@ -23,7 +23,7 @@ const About = () => {
       <PageHero
         badge="About Us"
         headline={<>We Build <span className="text-primary">Marketing Systems</span> That Drive Business Growth.</>}
-        subtitle="Brandleven is a digital marketing agency that designs and manages integrated systems to help ambitious businesses attract, convert, and grow revenue."
+        subtitle="Brandleven builds productized growth systems for ambitious businesses — integrated Attract, Convert and Grow systems powered by AI voice and video content, managed social presence, and conversion-focused web experiences."
         ctaText="Request a Strategy Call"
         secondaryCtaText="View Case Studies"
       />
@@ -32,10 +32,10 @@ const About = () => {
       <section className="py-20 md:py-28">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
-            <SectionHeading badge="Who We Are" title="A Systems-Led Digital Marketing Agency" center={false} />
+            <SectionHeading badge="Who We Are" title="A Systems-Led Growth Studio" center={false} />
             <div className="space-y-6 text-muted-foreground leading-relaxed">
               <p>
-                Brandleven designs and manages integrated digital marketing systems that help businesses attract the right audience, convert opportunities into customers, and grow revenue. We don't deliver isolated services — we build connected systems engineered for measurable business outcomes.
+                Brandleven builds productized growth systems that help businesses attract the right audience, convert opportunities into customers, and grow revenue — powered by AI voice and video content, managed social presence, and conversion-focused web experiences. We don't deliver isolated services — we build connected systems engineered for measurable business outcomes.
               </p>
               <p>
                 Operating fully remotely, we partner with ambitious businesses worldwide — combining strategy, execution, and continuous optimization across content, social, and conversion-focused web experiences to deliver real, compounding growth.

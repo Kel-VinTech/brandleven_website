@@ -71,7 +71,7 @@ const Disclaimer = () => {
       <section>
         <h2>7. Contact</h2>
         <p>
-          Questions about this disclaimer? Email <a href="mailto:contactbrandleven@gmail.com">contactbrandleven@gmail.com</a>.
+          Questions about this disclaimer? Email <a href="mailto:contact@brandleven.tech">contact@brandleven.tech</a>.
         </p>
       </section>
     </LegalLayout>

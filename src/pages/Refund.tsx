@@ -45,7 +45,7 @@ const Refund = () => {
       <section>
         <h2>5. Disputes</h2>
         <p>
-          If something isn't working for you, we'd much rather hear from you first. Reach out to <a href="mailto:contactbrandleven@gmail.com">contactbrandleven@gmail.com</a> and we'll do our best to find a fair resolution.
+          If something isn't working for you, we'd much rather hear from you first. Reach out to <a href="mailto:contact@brandleven.tech">contact@brandleven.tech</a> and we'll do our best to find a fair resolution.
         </p>
       </section>
     </LegalLayout>

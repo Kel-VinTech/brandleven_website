@@ -69,7 +69,7 @@ const Terms = () => {
       <section>
         <h2>8. Contact</h2>
         <p>
-          Questions about these terms? Email us at <a href="mailto:contactbrandleven@gmail.com">contactbrandleven@gmail.com</a>.
+          Questions about these terms? Email us at <a href="mailto:contact@brandleven.tech">contact@brandleven.tech</a>.
         </p>
       </section>
     </LegalLayout>

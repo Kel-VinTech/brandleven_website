@@ -59,7 +59,7 @@ const Privacy = () => {
       <section>
         <h2>6. Contact</h2>
         <p>
-          For privacy-related questions or requests, email <a href="mailto:contactbrandleven@gmail.com">contactbrandleven@gmail.com</a>.
+          For privacy-related questions or requests, email <a href="mailto:contact@brandleven.tech">contact@brandleven.tech</a>.
         </p>
       </section>
     </LegalLayout>
