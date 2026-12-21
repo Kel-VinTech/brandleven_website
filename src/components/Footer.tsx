@@ -68,7 +68,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Mail size={16} className="text-primary" />
-                <a href="mailto:contactbrandleven@gmail.com" className="hover:text-primary transition-colors">contactbrandleven@gmail.com</a>
+                <a href="mailto:contact@brandleven.tech" className="hover:text-primary transition-colors">contact@brandleven.tech</a>
               </li>
               <li className="flex items-center gap-2">
                 <MapPin size={16} className="text-primary" />
